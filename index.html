@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Interativo: Bioética e Segurança do Paciente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .question-container {
+            border-left: 4px solid transparent;
+            transition: border-color 0.3s ease-in-out;
+        }
+        .feedback {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out;
+            opacity: 0;
+        }
+        .feedback.show {
+            max-height: 1000px; /* valor alto para permitir expansão */
+            opacity: 1;
+        }
+        .answer-btn {
+            transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto p-4 sm:p-6 md:p-10">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl sm:text-5xl font-bold text-teal-700 mb-2">Quiz Interativo</h1>
+            <p class="text-lg text-gray-600">Bioética e Segurança do Paciente - Nível Superior</p>
+        </header>
+
+        <main class="space-y-16">
+            
+            <!-- TEMA 1 -->
+            <section id="tema1">
+                <h2 class="text-2xl font-bold text-teal-600 border-b-2 border-teal-200 pb-2 mb-8">Tema 1: Bioética e Princípios Fundamentais</h2>
+                
+                <!-- Pergunta 1.1 -->
+                <div class="question-container bg-white p-6 rounded-lg shadow-sm mb-8">
+                    <p class="text-md font-semibold text-gray-700 mb-4">1. A Declaração Universal sobre Bioética e Direitos Humanos estabelece princípios norteadores para a prática médica e o avanço científico. Considerando o princípio da beneficência, analise as afirmativas a seguir e assinale a correta:</p>
+                    <div class="space-y-3">
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">a) O princípio da beneficência útil foca exclusivamente na geração de resultados positivos diretos para o paciente, desconsiderando os riscos e inconvenientes associados ao tratamento.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">b) A maximização dos efeitos benéficos e a minimização dos efeitos maléficos são conceitos dissociados do princípio da beneficência, pertencendo a outra esfera da bioética.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300" data-correct="true">c) A beneficência positiva se refere à obrigação de gerar resultados positivos, enquanto a beneficência útil exige que os benefícios e os inconvenientes sejam equilibrados, numa análise de proporcionalidade.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">d) A condição de vulnerabilidade do paciente, seja ela física, mental ou social, é um fator que mitiga a aplicação do princípio da beneficência, uma vez que o paciente se torna sujeito de pesquisa.</button>
+                    </div>
+                    <div class="feedback mt-6 bg-gray-50 p-5 rounded-md text-sm">
+                        <p class="font-bold text-gray-700 mb-3">Gabarito Comentado:</p>
+                        <p class="text-red-700 mb-2"><strong>a) Incorreta.</strong> A beneficência útil, pelo contrário, exige a ponderação entre benefícios, riscos e inconvenientes, não focando apenas nos resultados positivos.</p>
+                        <p class="text-red-700 mb-2"><strong>b) Incorreta.</strong> Maximizar benefícios e minimizar malefícios são a essência e o objetivo prático do princípio da beneficência na prática clínica.</p>
+                        <p class="text-green-700 font-semibold mb-2"><strong>c) Correta.</strong> A alternativa descreve com precisão a distinção feita no documento entre beneficência positiva (gerar benefícios) e beneficência útil (equilibrar benefícios e inconvenientes/riscos).</p>
+                        <p class="text-red-700 mb-2"><strong>d) Incorreta.</strong> A vulnerabilidade do paciente é o principal motivo que reforça a necessidade de aplicar o princípio da beneficência, e não um fator que o mitiga.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 1.2 -->
+                <div class="question-container bg-white p-6 rounded-lg shadow-sm mb-8">
+                    <p class="text-md font-semibold text-gray-700 mb-4">2. No contexto da gestão de riscos em saúde, os princípios da prevenção e da precaução são ferramentas essenciais. Um hospital está avaliando a implementação de uma nova tecnologia cirúrgica, cujos efeitos a longo prazo ainda não são totalmente conhecidos, mas que teoricamente poderia trazer benefícios. A decisão de adotar medidas de monitoramento intensivo e protocolos de segurança adicionais para os primeiros pacientes submetidos ao procedimento, mesmo sem a certeza de um dano futuro, caracteriza a aplicação do:</p>
+                    <div class="space-y-3">
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300" data-correct="true">a) Princípio da precaução, que se aplica a medidas para evitar um dano desconhecido, mas considerado possível.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">b) Princípio da prevenção, pois visa evitar um dano já conhecido e esperado associado a qualquer nova tecnologia.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">c) Princípio da beneficência útil, equilibrando os benefícios conhecidos da tecnologia com os danos possíveis.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">d) Princípio do respeito pela vulnerabilidade humana, pois reconhece a fragilidade dos pacientes diante de novas tecnologias.</button>
+                    </div>
+                    <div class="feedback mt-6 bg-gray-50 p-5 rounded-md text-sm">
+                        <p class="font-bold text-gray-700 mb-3">Gabarito Comentado:</p>
+                        <p class="text-green-700 font-semibold mb-2"><strong>a) Correta.</strong> A situação descreve um cenário de incerteza científica sobre um dano futuro, mas possível. A adoção de medidas para evitar esse dano potencial é a definição exata do princípio da precaução.</p>
+                        <p class="text-red-700 mb-2"><strong>b) Incorreta.</strong> O princípio da prevenção se aplica a riscos e danos já conhecidos e estabelecidos, não a cenários de incerteza sobre efeitos a longo prazo.</p>
+                        <p class="text-red-700 mb-2"><strong>c) Incorreta.</strong> Embora a beneficência útil seja relevante, o princípio que justifica especificamente a ação diante de um risco desconhecido é o da precaução.</p>
+                        <p class="text-red-700 mb-2"><strong>d) Incorreta.</strong> O respeito à vulnerabilidade é um princípio amplo que fundamenta a ação, mas a ferramenta específica para lidar com o risco incerto é a precaução.</p>
+                    </div>
+                </div>
+                 <!-- Continuação das perguntas do Tema 1... -->
+            </section>
+
+             <!-- TEMA 2 -->
+             <section id="tema2">
+                <h2 class="text-2xl font-bold text-teal-600 border-b-2 border-teal-200 pb-2 mb-8">Tema 2: Direitos do Paciente, OMS e Comunicação</h2>
+                
+                <!-- Pergunta 2.1 -->
+                <div class="question-container bg-white p-6 rounded-lg shadow-sm mb-8">
+                    <p class="text-md font-semibold text-gray-700 mb-4">1. Segundo as diretrizes da Organização Mundial de Saúde (OMS) para a segurança do paciente, diversos direitos são fundamentais para diminuir riscos e prevenir danos. Assinale a alternativa que NÃO corresponde a um desses direitos:</p>
+                    <div class="space-y-3">
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">a) Ser envolvido nas decisões sobre seu cuidado, juntamente com sua família, e ter acesso aos seus registros médicos.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">b) Receber um cuidado que seja oportuno, eficaz e seguro, prestado por profissionais qualificados e competentes.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">c) Ter garantida a privacidade e a confidencialidade, sendo tratado com dignidade e respeito, livre de discriminação.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300" data-correct="true">d) Aceitar passivamente o plano terapêutico proposto, confiando que a equipe de saúde tomará todas as decisões sem a necessidade de sua participação ativa.</button>
+                    </div>
+                    <div class="feedback mt-6 bg-gray-50 p-5 rounded-md text-sm">
+                         <p class="font-bold text-gray-700 mb-3">Gabarito Comentado:</p>
+                        <p class="text-red-700 mb-2"><strong>a) Incorreta.</strong> O envolvimento do paciente e família e o acesso a registros são direitos essenciais preconizados pela OMS.</p>
+                        <p class="text-red-700 mb-2"><strong>b) Incorreta.</strong> Receber cuidado oportuno, eficaz e seguro é um dos pilares da segurança do paciente segundo a OMS.</p>
+                        <p class="text-red-700 mb-2"><strong>c) Incorreta.</strong> Dignidade, respeito, privacidade e confidencialidade são direitos fundamentais do paciente.</p>
+                        <p class="text-green-700 font-semibold mb-2"><strong>d) Correta.</strong> Esta alternativa descreve uma postura passiva, que contradiz diretamente os direitos de ser informado, ouvido, compreendido e envolvido ativamente nas decisões, que são cruciais para a segurança.</p>
+                    </div>
+                </div>
+                <!-- Continuação das perguntas do Tema 2... -->
+            </section>
+
+             <!-- TEMA 3 -->
+             <section id="tema3">
+                <h2 class="text-2xl font-bold text-teal-600 border-b-2 border-teal-200 pb-2 mb-8">Tema 3: Normativas dos Conselhos de Medicina (CFM e CRMs)</h2>
+                
+                <!-- Pergunta 3.1 -->
+                <div class="question-container bg-white p-6 rounded-lg shadow-sm mb-8">
+                    <p class="text-md font-semibold text-gray-700 mb-4">1. A Resolução CFM n. 2.311/22 regulamenta a cirurgia robótica no Brasil, estabelecendo critérios de segurança. Sobre essa modalidade cirúrgica, é correto afirmar que:</p>
+                    <div class="space-y-3">
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">a) É uma técnica experimental, cuja eficácia e segurança ainda estão em fase de comprovação, devendo ser usada com cautela.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">b) A sua implementação desobriga os hospitais de manterem estrutura para procedimentos de alta complexidade, devido à precisão do robô.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300" data-correct="true">c) Pode ser utilizada por via minimamente invasiva, aberta ou combinada, para tratar doenças em que sua eficácia e segurança já foram comprovadas.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">d) A responsabilidade pela segurança do paciente é exclusiva do cirurgião que opera o console, isentando o hospital e a equipe auxiliar.</button>
+                    </div>
+                     <div class="feedback mt-6 bg-gray-50 p-5 rounded-md text-sm">
+                         <p class="font-bold text-gray-700 mb-3">Gabarito Comentado:</p>
+                        <p class="text-red-700 mb-2"><strong>a) Incorreta.</strong> A resolução se aplica a procedimentos onde a eficácia e segurança já foram comprovadas, não se tratando de uma técnica experimental.</p>
+                        <p class="text-red-700 mb-2"><strong>b) Incorreta.</strong> Ao contrário, a resolução exige que os hospitais com cirurgia robótica sejam estruturados para realizar procedimentos de alta complexidade.</p>
+                        <p class="text-green-700 font-semibold mb-2"><strong>c) Correta.</strong> A resolução define a cirurgia robótica como uma modalidade aplicável a diferentes vias de acesso para doenças com eficácia e segurança já estabelecidas.</p>
+                        <p class="text-red-700 mb-2"><strong>d) Incorreta.</strong> A segurança do paciente é uma responsabilidade compartilhada por toda a equipe e pela instituição, não exclusiva do cirurgião principal.</p>
+                    </div>
+                </div>
+                <!-- Continuação das perguntas do Tema 3... -->
+            </section>
+
+             <!-- TEMA 4 -->
+            <section id="tema4">
+                <h2 class="text-2xl font-bold text-teal-600 border-b-2 border-teal-200 pb-2 mb-8">Tema 4: Programa Nacional de Segurança do Paciente (PNSP) e RDCs ANVISA</h2>
+                
+                <!-- Pergunta 4.1 -->
+                <div class="question-container bg-white p-6 rounded-lg shadow-sm mb-8">
+                    <p class="text-md font-semibold text-gray-700 mb-4">1. A Portaria MS n. 529/2013, que instituiu o Programa Nacional de Segurança do Paciente (PNSP), define "incidente" como:</p>
+                    <div class="space-y-3">
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">a) Um evento ou circunstância que resulta, obrigatoriamente, em dano desnecessário ao paciente.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300" data-correct="true">b) Um evento ou circunstância que poderia ter resultado, ou que resultou, em dano desnecessário ao paciente.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">c) Um agravo à saúde ocasionado exclusivamente pelo uso de um produto submetido à vigilância sanitária.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">d) O comprometimento da estrutura ou função do corpo, incluindo sofrimento, morte ou incapacidade.</button>
+                    </div>
+                     <div class="feedback mt-6 bg-gray-50 p-5 rounded-md text-sm">
+                         <p class="font-bold text-gray-700 mb-3">Gabarito Comentado:</p>
+                        <p class="text-red-700 mb-2"><strong>a) Incorreta.</strong> Esta é a definição de "evento adverso", onde o dano de fato ocorre.</p>
+                        <p class="text-green-700 font-semibold mb-2"><strong>b) Correta.</strong> Esta é a definição precisa de "incidente". A principal característica é que o dano pode ou não ocorrer. Um incidente que não atinge o paciente é chamado de "near miss" ou "quase erro".</p>
+                        <p class="text-red-700 mb-2"><strong>c) Incorreta.</strong> Esta é uma definição mais específica de evento adverso relacionada à tecnovigilância ou farmacovigilância.</p>
+                        <p class="text-red-700 mb-2"><strong>d) Incorreta.</strong> Esta é a definição de "dano", que é o resultado de um evento adverso.</p>
+                    </div>
+                </div>
+                <!-- Continuação das perguntas do Tema 4... -->
+            </section>
+
+             <!-- TEMA 5 -->
+            <section id="tema5">
+                <h2 class="text-2xl font-bold text-teal-600 border-b-2 border-teal-200 pb-2 mb-8">Tema 5: Atributos da Qualidade em Serviços de Saúde</h2>
+                
+                <!-- Pergunta 5.1 -->
+                <div class="question-container bg-white p-6 rounded-lg shadow-sm mb-8">
+                    <p class="text-md font-semibold text-gray-700 mb-4">1. Um hospital implementa um novo sistema de agendamento online e triagem avançada que consegue reduzir significativamente o tempo que os pacientes com dor torácica aguardam para receber o primeiro eletrocardiograma. Esta melhoria está mais diretamente relacionada a qual atributo da qualidade?</p>
+                    <div class="space-y-3">
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">a) Efetividade.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">b) Equidade.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300" data-correct="true">c) Oportunidade.</button>
+                        <button class="answer-btn w-full text-left p-4 border-2 border-gray-200 rounded-lg hover:bg-teal-50 hover:border-teal-300">d) Segurança.</button>
+                    </div>
+                    <div class="feedback mt-6 bg-gray-50 p-5 rounded-md text-sm">
+                         <p class="font-bold text-gray-700 mb-3">Gabarito Comentado:</p>
+                        <p class="text-red-700 mb-2"><strong>a) Incorreta.</strong> Efetividade se refere ao cuidado baseado em evidência científica, garantindo que quem precisa do cuidado o receba.</p>
+                        <p class="text-red-700 mb-2"><strong>b) Incorreta.</strong> Equidade se refere à ausência de variação na qualidade do cuidado por características pessoais (gênero, etnia, etc.).</p>
+                        <p class="text-green-700 font-semibold mb-2"><strong>c) Correta.</strong> O atributo Oportunidade é definido exatamente pela "redução do tempo de espera e de atrasos potencialmente danosos", como no caso da dor torácica, uma condição tempo-sensível.</p>
+                        <p class="text-red-700 mb-2"><strong>d) Incorreta.</strong> Segurança é evitar lesões e danos decorrentes do cuidado. Embora a redução do tempo melhore a segurança, o atributo primário em questão é a oportunidade.</p>
+                    </div>
+                </div>
+                <!-- Continuação das perguntas do Tema 5... -->
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const answerButtons = document.querySelectorAll('.answer-btn');
+
+            answerButtons.forEach(button => {
+                button.addEventListener('click', (event) => {
+                    const selectedBtn = event.currentTarget;
+                    const questionContainer = selectedBtn.closest('.question-container');
+                    const feedbackDiv = questionContainer.querySelector('.feedback');
+                    const allBtnsInQuestion = questionContainer.querySelectorAll('.answer-btn');
+                    
+                    const isCorrect = selectedBtn.dataset.correct === 'true';
+
+                    // Desabilitar todos os botões da questão
+                    allBtnsInQuestion.forEach(btn => {
+                        btn.disabled = true;
+                        btn.classList.remove('hover:bg-teal-50', 'hover:border-teal-300');
+                        
+                        // Revelar a resposta correta
+                        if (btn.dataset.correct === 'true') {
+                            btn.classList.add('bg-green-100', 'border-green-500', 'text-green-800', 'font-semibold');
+                        }
+                    });
+
+                    // Marcar a resposta selecionada
+                    if (!isCorrect) {
+                        selectedBtn.classList.remove('bg-green-100', 'border-green-500', 'text-green-800');
+                        selectedBtn.classList.add('bg-red-100', 'border-red-500', 'text-red-800', 'font-semibold');
+                    }
+                    
+                    // Mostrar o feedback
+                    if (feedbackDiv) {
+                        feedbackDiv.classList.add('show');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
